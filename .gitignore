@@ -1,0 +1,6 @@
+# Local workspace: source repositories and local data
+code_and_data/
+
+# Python cache
+__pycache__/
+*.py[cod]
